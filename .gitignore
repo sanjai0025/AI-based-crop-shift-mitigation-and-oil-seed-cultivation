@@ -1,0 +1,28 @@
+# React
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Spring Boot
+backend/target/
+*.class
+*.jar
+*.war
+
+# Python
+ai-service/__pycache__/
+ai-service/.venv/
+ai-service/venv/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
